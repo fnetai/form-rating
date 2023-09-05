@@ -1,0 +1,10 @@
+name: form-rating
+bundleName: FLOWNET_FORM_RATING
+features:
+  form: true
+dependencies:
+  - path: dist/two
+    package: "@flownet/form-node-core"
+    version: ^0.1
+  - package: "@mui/material"
+    version: ^5

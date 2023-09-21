@@ -4,10 +4,10 @@ targets:
     deploy:
       params:
         name: "@flownet/form-rating"
-        version: 0.2.2
+        version: 0.2.3
     build:
-      id: f5d5f3d5-1be2-40a7-8e5b-057328580498
-      ts: 1694986061091
+      id: 6baa22b8-b3c5-43ac-b406-2061ab17f111
+      ts: 1695315873008
   - name: gitlab
     deploy:
       params:
@@ -15,5 +15,5 @@ targets:
         branch: staging
     enabled: true
     build:
-      id: f5d5f3d5-1be2-40a7-8e5b-057328580498
-      ts: 1694986070165
+      id: 6baa22b8-b3c5-43ac-b406-2061ab17f111
+      ts: 1695315883375

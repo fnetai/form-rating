@@ -1,19 +1,11 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        name: "@flownet/form-rating"
-        version: 0.2.4
-    build:
-      id: cNZpFR8vZHx5RYaOtcyl1drQ
-      ts: 1696559460537
-  - name: gitlab
-    deploy:
-      params:
-        name: form-rating
-        branch: staging
+    params:
+      name: "@flownet/form-rating"
+      version: 0.2.5
+  - name: gcs
     enabled: true
-    build:
-      id: cNZpFR8vZHx5RYaOtcyl1drQ
-      ts: 1696559469015
+    params:
+      name: "@flownet/form-rating"
+      version: 0.2.5

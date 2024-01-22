@@ -1,4 +1,4 @@
 name: form-rating
-features:
-  form: true
-  cli: false
+
+npm::name: "@flownet/form-rating"
+s::repo.url: https://gitlab.com/fnetai/form-rating.git

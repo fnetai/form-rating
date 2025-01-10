@@ -1,4 +1,10 @@
 name: form-rating
 
-npm::name: "@flownet/form-rating"
+npm::name: "@fnet/form-rating"
 s::repo.url: https://gitlab.com/fnetai/form-rating.git
+
+features:
+  cli: false
+  s::app.extend: false
+
+  t::dev::s::app.extend: true  

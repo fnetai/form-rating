@@ -1,19 +1,18 @@
-# @flownet/form-rating
+# @fnet/form-rating
 
-The primary purpose of the project titled as `@flownet/form-rating` is to provide end-users with a means to display and utilize an interactive star rating system within a webpage or application. This project leverages React.js, a popular JavaScript library, for its execution.
+The `@fnet/form-rating` is a simple and flexible React component that allows you to incorporate a star rating feature into your application. It's designed to be straightforward to use and easily fits into layouts created using the `@fnet/react-layout-asya` library. With its integration of Material-UI components, it provides a familiar look and feel consistent with modern web applications.
 
-## Overview
+## How It Works
 
-Users can interact with the `@flownet/form-rating` component (such as clicking on the star elements) to denote a particular rating. It is built with a responsive design approach, allowing versatile usage across devices with differing screen sizes.
+The `@fnet/form-rating` component utilizes React and Material-UI to deliver a star rating input. When you include this component in your application, it presents a set of stars that users can click on to rate an item. The component captures the user's input and presents it in a structured layout, allowing developers to easily retrieve and utilize the rating values within their application logic.
 
-**Input Values and Precision**: The project uses initialValue and inputPrecision to control the basic functionality of the form-rating component. The initialValue represents the default rating displayed. The inputPrecision controls the increment value for the rating system.
+## Key Features
 
-### Ratings Component
+- **User-Friendly Rating Input**: Provides an intuitive interface for users to give ratings using a star system.
+- **Customizable Precision**: Allows flexibility in the granularity of ratings, with precision settings that can display half stars or other increments.
+- **Responsive Design**: Adapts the size of the component according to the viewport, ensuring a consistent appearance across different screen sizes.
+- **Integration with React and Material-UI**: Utilizes familiar React patterns and Material-UI components for ease of integration.
 
-The core functionality of the project hinges on a component sourced from the '@mui/material/Rating' library. The project uses React state hooks to drive its behavior. The 'defaultValue' and 'precision' properties of the Rating component are used to handle the user's input, and their choices determine the displayed rating.
+## Conclusion
 
-### Layout Component
-
-The `@flownet/react-layout-asya` library is used to control the layout or the appearance of the form-rating component on the screen, ensuring it fits seamlessly into the overall design of the webpage or application where it's utilized.
-
-In conclusion, `@flownet/form-rating` serves as an easy-to-implement, user-friendly solution that enables end-users to rate an item, review, or experience, adding an interactive element to the content. The precision and flexible layout reflect the careful consideration of the user's expectations, making it a valuable tool for enhancing user engagement.
+The `@fnet/form-rating` component effectively adds a simple yet versatile star rating feature to your React-based applications. It integrates seamlessly with existing layouts and uses responsive design principles to maintain visual consistency. Whether you're looking to gather user feedback or enhance interactivity, this component provides a reliable solution.

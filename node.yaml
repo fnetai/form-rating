@@ -5,6 +5,6 @@ s::repo.url: https://gitlab.com/fnetai/form-rating.git
 
 features:
   cli: false
-  s::app.extend: false
-
-  t::dev::s::app.extend: true  
+  app: false
+  
+  t::dev::app: true  

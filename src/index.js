@@ -3,17 +3,23 @@ import Layout from "@fnet/react-layout-asya";
 
 import Rating from '@mui/material/Rating';
 
-export default (props) => {
+export default ({ input, ...props } = {}) => {
 
-    const [inputValue] = React.useState(props.input?.value || 0);
-    const [inputPrecision] = React.useState(props.input?.precision || 0.5);
+  const forms = props?.forms || {};
 
-    return (
-        <Layout {...props}>
-            <Rating
-                defaultValue={inputValue}
-                precision={inputPrecision}
-                sx={{ fontSize: "calc(2.5vh + 2.5vw)" }} />
-        </Layout>
-    );
+  const [inputValue, setInputValue] = React.useState(input?.value || 0);
+
+  React.useEffect(() => {
+    forms.setInputValue = setInputValue;
+  }, []);
+
+  return (
+    <Layout {...props} title="Rating" description="Rating component from Material-UI">
+      <Rating
+        defaultValue={inputValue}
+        precision={input?.precision || 0.5}
+        onChange={input?.onChange}
+        sx={{ fontSize: "calc(var(--font-size)*2)" }} />
+    </Layout>
+  );
 }

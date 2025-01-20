@@ -19,7 +19,7 @@ export default ({ input, ...props } = {}) => {
         defaultValue={inputValue}
         precision={input?.precision || 0.5}
         onChange={input?.onChange}
-        sx={{ fontSize: "calc(var(--font-size)*2)" }} />
+        sx={{ fontSize: "2.5rem" }} />
     </Layout>
   );
 }

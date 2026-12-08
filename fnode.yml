@@ -4,6 +4,7 @@ npm::name: "@fnet/form-rating"
 s::repo.url: https://github.com/fnetai/form-rating.git
 
 features:
+  s::runtime.type: bun
   cli: false
   app: false
   
